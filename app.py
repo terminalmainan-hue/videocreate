@@ -26,7 +26,7 @@ def secret(nama, default=None):
         return os.environ.get(nama, default)
 
 
-MODEL = secret("GEMINI_MODEL", "gemini-2.5-flash")  # ganti lewat secrets bila model berubah
+MODEL = secret("GEMINI_MODEL", "gemini-3.5-flash-lite")  # ganti lewat secrets bila model berubah
 BATAS_PANGGILAN = int(secret("BATAS_PANGGILAN", 80))  # batas panggilan AI per sesi (lindungi kuota)
 TIMEOUT_MS = 90_000
 KATA_PER_DETIK = 2.3  # perkiraan kecepatan bicara Bahasa Indonesia
